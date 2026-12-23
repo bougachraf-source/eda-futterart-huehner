@@ -1,6 +1,6 @@
-pandas
-openpyxl
-seaborn
+jupyter
 matplotlib
+pandas
 scipy
+seaborn
 streamlit
